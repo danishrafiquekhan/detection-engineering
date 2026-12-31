@@ -20,7 +20,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install sigma-cli
-        run: pipx install sigma-cli && pipx inject sigma-cli pysigma-backend-kusto
+        run: pipx install sigma-cli==3.1.0 && pipx inject sigma-cli pysigma-backend-kusto==1.0.1
 
       - name: Validate every Sigma rule converts cleanly
         run: |
